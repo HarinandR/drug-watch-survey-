@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DrugWatch | Stakeholder Survey</title>
+<style>
+:root{--navy:#102a43;--blue:#1769aa;--teal:#0f766e;--bg:#f3f7fb;--ink:#183247;--muted:#607487;--line:#d8e2ec}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink)}
+header{background:linear-gradient(120deg,#102a43,#1769aa);color:#fff;padding:30px 18px}
+.wrap{max-width:900px;margin:auto;padding:0 16px}.brand{font-size:13px;letter-spacing:2px;text-transform:uppercase;opacity:.85}
+h1{margin:7px 0;font-size:clamp(26px,5vw,38px)}header p{max-width:760px;margin:8px 0 0;color:#e5f1fb}
+main{padding:22px 0 50px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;margin:0 0 16px;box-shadow:0 4px 18px #17324d0a}
+h2{font-size:20px;margin:0 0 14px;color:var(--navy)}.note{background:#eaf4fb;border-left:4px solid var(--blue);padding:12px 14px;border-radius:8px;color:#24465f}
+label{display:block;font-weight:650;margin:14px 0 6px}.sub{display:block;font-weight:400;color:var(--muted);font-size:14px}
+input[type=text],input[type=email],select,textarea{width:100%;padding:11px 12px;border:1px solid #bacbd9;border-radius:9px;font:inherit;background:#fff}
+.options{display:grid;gap:8px;margin-top:8px}.opt{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);padding:10px 12px;border-radius:9px;font-weight:400;margin:0}.opt input{margin-top:5px}
+.q{padding:12px 0 16px;border-bottom:1px solid #edf1f5}.q:last-child{border:0}.qtitle{font-weight:700}.qtitle span{display:block;font-weight:500;color:var(--muted);font-size:14px}
+button{background:var(--teal);color:#fff;border:0;border-radius:10px;padding:13px 22px;font:700 16px system-ui;cursor:pointer}button:disabled{opacity:.55;cursor:wait}
+.small{font-size:13px;color:var(--muted)}.error{color:#a61b1b;font-weight:650}.success{color:#086b4f;font-weight:700}
+#result{display:none}.metric{display:inline-block;background:#edf7f5;border:1px solid #cce8df;border-radius:10px;padding:10px 14px;margin:6px 6px 6px 0}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:18px}
+</style></head>
+<body>
+<header><div class="wrap"><div class="brand">YIP 9.0 · Innovation Stakeholder Study</div><h1>DrugWatch – Stakeholder Survey</h1>
+<p><b>ഡ്രഗ്‌വാച്ച് – പങ്കാളികളുടെ അഭിപ്രായ സർവേ</b><br>Understanding community concerns and evaluating a proposed discreet, user-activated emergency alert wearable.</p></div></header>
+<main class="wrap">
+<div class="card"><div class="note"><b>Purpose / ലക്ഷ്യം:</b> This survey introduces the proposed DrugWatch concept and gathers stakeholder needs, concerns and suggestions. DrugWatch is a concept/prototype, not an operating emergency service. It does not automatically identify or accuse anyone. Alerts would be initiated by the wearer and shared only with selected, authorized recipients.<br><br>
+ഈ സർവേ ഡ്രഗ്‌വാച്ച് ആശയം പരിചയപ്പെടുത്തുകയും ജനങ്ങളുടെ ആവശ്യങ്ങളും ആശങ്കകളും നിർദേശങ്ങളും മനസ്സിലാക്കുകയും ചെയ്യുന്നു. ഇത് ഇപ്പോൾ ഒരു ആശയം/പ്രോട്ടോടൈപ്പ് മാത്രമാണ്; പ്രവർത്തിക്കുന്ന അടിയന്തര സേവനം അല്ല.</div>
+<p class="small">Please do not enter details about a named person, a specific allegation, or any private incident. Full house address is not required; locality/place is enough. Participation is voluntary.</p></div>
+
+<form id="survey">
+<div class="card"><h2>1. Respondent details / പ്രതികരിക്കുന്ന വ്യക്തിയുടെ വിവരങ്ങൾ</h2>
+<label>Name / പേര് <span class="sub">Optional / നിർബന്ധമില്ല</span><input type="text" name="name" maxlength="80" placeholder="Your name / പേര്"></label>
+<label>Email address / ഇ-മെയിൽ വിലാസം *<input type="email" name="email" required maxlength="120" placeholder="name@example.com"></label>
+<p class="small">One submission is allowed per email address. Your email is used to prevent duplicate responses and send the survey receipt.</p>
+<label>Locality / പ്രദേശം *<input type="text" name="locality" required maxlength="100" placeholder="Ward / locality / പ്രദേശം"></label>
+<label>Place / സ്ഥലം *<input type="text" name="place" required maxlength="100" placeholder="Town / Panchayat / Municipality"></label>
+<label>District / ജില്ല<select name="district" required><option value="">Select / തിരഞ്ഞെടുക്കുക</option><option>Kollam</option><option>Thiruvananthapuram</option><option>Pathanamthitta</option><option>Alappuzha</option><option>Kottayam</option><option>Idukki</option><option>Ernakulam</option><option>Thrissur</option><option>Palakkad</option><option>Malappuram</option><option>Kozhikode</option><option>Wayanad</option><option>Kannur</option><option>Kasaragod</option><option>Other</option></select></label>
+<div class="q"><div class="qtitle">Stakeholder group / നിങ്ങൾ ഏത് വിഭാഗത്തിൽപ്പെടുന്നു? *</div><div class="options">
+<label class="opt"><input type="radio" name="group" value="Student / വിദ്യാർത്ഥി" required>Student / വിദ്യാർത്ഥി</label>
+<label class="opt"><input type="radio" name="group" value="Parent or guardian / രക്ഷിതാവ്">Parent or guardian / രക്ഷിതാവ്</label>
+<label class="opt"><input type="radio" name="group" value="Teacher or school staff / അധ്യാപകൻ">Teacher or school staff / അധ്യാപകൻ</label>
+<label class="opt"><input type="radio" name="group" value="Community member / പൊതുജനങ്ങൾ">Community member / പൊതുജനങ്ങൾ</label>
+<label class="opt"><input type="radio" name="group" value="Health or social worker / ആരോഗ്യ-സാമൂഹിക പ്രവർത്തകൻ">Health or social worker / ആരോഗ്യ-സാമൂഹിക പ്രവർത്തകൻ</label>
+<label class="opt"><input type="radio" name="group" value="Police or public safety professional / പോലീസ്-സുരക്ഷാ വിഭാഗം">Police or public safety professional / പോലീസ്-സുരക്ഷാ വിഭാഗം</label>
+<label class="opt"><input type="radio" name="group" value="Other / മറ്റുള്ളവർ">Other / മറ്റുള്ളവർ</label></div></div>
+</div>
+
+<div class="card"><h2>2. Understanding the problem / പ്രശ്നത്തെക്കുറിച്ചുള്ള ധാരണ</h2>
+<div class="q"><div class="qtitle">Q1. How important is it to have a discreet and easy way to seek help in a potentially unsafe drug-related situation? <span>മയക്കുമരുന്നുമായി ബന്ധപ്പെട്ട് അപകടസാധ്യതയുള്ള സാഹചര്യത്തിൽ രഹസ്യമായും എളുപ്പത്തിലും സഹായം തേടാനുള്ള മാർഗം എത്രത്തോളം പ്രധാനമാണ്?</span></div><div class="options">
+<label class="opt"><input type="radio" name="importance" value="Very important" required>Very important / വളരെ പ്രധാനമാണ്</label><label class="opt"><input type="radio" name="importance" value="Important">Important / പ്രധാനമാണ്</label><label class="opt"><input type="radio" name="importance" value="Not sure">Not sure / ഉറപ്പില്ല</label><label class="opt"><input type="radio" name="importance" value="Not important">Not important / പ്രധാനമല്ല</label></div></div>
+<div class="q"><div class="qtitle">Q2. What may prevent a person from seeking help or reporting a concern? <span>സഹായം തേടുന്നതിനോ വിവരം അറിയിക്കുന്നതിനോ ഒരാളെ തടയുന്ന കാരണങ്ങൾ എന്തൊക്കെയാകാം?</span></div><div class="options">
+<label class="opt"><input type="checkbox" name="barriers" value="Fear of retaliation / പ്രതികാരഭയം">Fear of retaliation / പ്രതികാരഭയം</label><label class="opt"><input type="checkbox" name="barriers" value="Fear of being identified / തിരിച്ചറിയപ്പെടുമെന്ന ഭയം">Fear of being identified / തിരിച്ചറിയപ്പെടുമെന്ന ഭയം</label><label class="opt"><input type="checkbox" name="barriers" value="Not knowing whom to contact / ആരെ സമീപിക്കണമെന്ന് അറിയില്ല">Not knowing whom to contact / ആരെ സമീപിക്കണമെന്ന് അറിയില്ല</label><label class="opt"><input type="checkbox" name="barriers" value="Social stigma / സാമൂഹിക അപമാനഭയം">Social stigma / സാമൂഹിക അപമാനഭയം</label><label class="opt"><input type="checkbox" name="barriers" value="No phone access or poor connectivity / ഫോൺ അല്ലെങ്കിൽ നെറ്റ്‌വർക്ക് ലഭ്യമല്ല">No phone access or poor connectivity / ഫോൺ അല്ലെങ്കിൽ നെറ്റ്‌വർക്ക് ലഭ്യമല്ല</label><label class="opt"><input type="checkbox" name="barriers" value="Other or unsure / മറ്റുള്ളവ അല്ലെങ്കിൽ ഉറപ്പില്ല">Other or unsure / മറ്റുള്ളവ അല്ലെങ്കിൽ ഉറപ്പില്ല</label></div></div>
+<div class="q"><div class="qtitle">Q3. In general, which channel do you think people would most likely use to seek urgent help? <span>അടിയന്തര സഹായത്തിനായി പൊതുവെ ആളുകൾ ഏത് മാർഗമാണ് കൂടുതലായി ഉപയോഗിക്കുക?</span></div><div class="options">
+<label class="opt"><input type="radio" name="channel" value="Call emergency services / അടിയന്തര സേവനത്തിലേക്ക് വിളിക്കുക" required>Call emergency services / അടിയന്തര സേവനത്തിലേക്ക് വിളിക്കുക</label><label class="opt"><input type="radio" name="channel" value="Contact family or trusted person / കുടുംബാംഗത്തെയോ വിശ്വസ്തനെയോ ബന്ധപ്പെടുക">Contact family or trusted person / കുടുംബാംഗത്തെയോ വിശ്വസ്തനെയോ ബന്ധപ്പെടുക</label><label class="opt"><input type="radio" name="channel" value="Use a phone SOS feature / ഫോണിലെ SOS സൗകര്യം">Use a phone SOS feature / ഫോണിലെ SOS സൗകര്യം</label><label class="opt"><input type="radio" name="channel" value="Tell a teacher or community worker / അധ്യാപകനെയോ സാമൂഹിക പ്രവർത്തകനെയോ അറിയിക്കുക">Tell a teacher or community worker / അധ്യാപകനെയോ സാമൂഹിക പ്രവർത്തകനെയോ അറിയിക്കുക</label><label class="opt"><input type="radio" name="channel" value="Not sure / ഉറപ്പില്ല">Not sure / ഉറപ്പില്ല</label></div></div>
+</div>
+
+<div class="card"><h2>3. Introducing DrugWatch / ഡ്രഗ്‌വാച്ച് പരിചയപ്പെടുത്തൽ</h2>
+<div class="note"><b>Proposed concept / നിർദേശിക്കുന്ന ആശയം:</b> DrugWatch is a wearable with a discreet, user-activated SOS control. When the wearer chooses to activate it, a paired phone/app could send an alert and location to pre-selected trusted contacts or an authorized response service, subject to technical and legal approval. It is not an automatic drug detector and does not replace emergency services.<br><br>
+ഡ്രഗ്‌വാച്ച് ഉപയോക്താവിന് സ്വയം പ്രവർത്തിപ്പിക്കാവുന്ന SOS സൗകര്യമുള്ള ഒരു ധരിക്കാവുന്ന ഉപകരണമാണ്. ഉപയോക്താവ് അലർട്ട് പ്രവർത്തിപ്പിക്കുമ്പോൾ, ബന്ധിപ്പിച്ച ഫോണിലൂടെയോ ആപ്പിലൂടെയോ മുൻകൂട്ടി തിരഞ്ഞെടുത്ത വിശ്വസ്തരായ വ്യക്തികൾക്ക് അല്ലെങ്കിൽ അനുമതിയുള്ള പ്രതികരണ സംവിധാനത്തിന് ലൊക്കേഷൻ ഉൾപ്പെടെയുള്ള സന്ദേശം അയയ്ക്കാൻ കഴിയുന്ന രീതിയിലാണ് ആശയം.</div>
+<div class="q"><div class="qtitle">Q4. How useful do you think this concept could be? <span>ഈ ആശയം എത്രത്തോളം പ്രയോജനകരമാകുമെന്ന് കരുതുന്നു?</span></div><div class="options">
+<label class="opt"><input type="radio" name="usefulness" value="Very useful" required>Very useful / വളരെ പ്രയോജനകരം</label><label class="opt"><input type="radio" name="usefulness" value="Somewhat useful">Somewhat useful / കുറച്ചൊക്കെ പ്രയോജനകരം</label><label class="opt"><input type="radio" name="usefulness" value="Not sure">Not sure / ഉറപ്പില്ല</label><label class="opt"><input type="radio" name="usefulness" value="Not useful">Not useful / പ്രയോജനകരമല്ല</label></div></div>
+<div class="q"><div class="qtitle">Q5. Which feature would be most valuable? <span>ഏത് സവിശേഷതയ്ക്കാണ് കൂടുതൽ പ്രാധാന്യം നൽകേണ്ടത്?</span></div><div class="options">
+<label class="opt"><input type="radio" name="feature" value="Discreet SOS button / രഹസ്യ SOS ബട്ടൺ" required>Discreet SOS button / രഹസ്യ SOS ബട്ടൺ</label><label class="opt"><input type="radio" name="feature" value="Location sharing / ലൊക്കേഷൻ പങ്കിടൽ">Location sharing / ലൊക്കേഷൻ പങ്കിടൽ</label><label class="opt"><input type="radio" name="feature" value="Alert to trusted contacts / വിശ്വസ്തർക്കുള്ള അലർട്ട്">Alert to trusted contacts / വിശ്വസ്തർക്കുള്ള അലർട്ട്</label><label class="opt"><input type="radio" name="feature" value="Vibration confirmation / വൈബ്രേഷൻ സ്ഥിരീകരണം">Vibration confirmation / വൈബ്രേഷൻ സ്ഥിരീകരണം</label><label class="opt"><input type="radio" name="feature" value="Low-network support / നെറ്റ്‌വർക്ക് കുറവുള്ളപ്പോഴുള്ള പിന്തുണ">Low-network support / നെറ്റ്‌വർക്ക് കുറവുള്ളപ്പോഴുള്ള പിന്തുണ</label></div></div>
+<div class="q"><div class="qtitle">Q6. Who should receive an alert initiated by the wearer? <span>ഉപയോക്താവ് അയക്കുന്ന അലർട്ട് ആർക്കാണ് ലഭിക്കേണ്ടത്?</span></div><div class="options">
+<label class="opt"><input type="radio" name="recipient" value="Trusted family member or guardian" required>Trusted family member or guardian / വിശ്വസ്ത കുടുംബാംഗം അല്ലെങ്കിൽ രക്ഷിതാവ്</label><label class="opt"><input type="radio" name="recipient" value="Chosen school or institution contact">Chosen school or institution contact / തിരഞ്ഞെടുത്ത സ്കൂൾ അധികൃതർ</label><label class="opt"><input type="radio" name="recipient" value="Authorized emergency response service">Authorized emergency response service / അനുമതിയുള്ള അടിയന്തര പ്രതികരണ സേവനം</label><label class="opt"><input type="radio" name="recipient" value="More than one selected recipient">More than one selected recipient / ഒന്നിലധികം തിരഞ്ഞെടുത്തവർ</label><label class="opt"><input type="radio" name="recipient" value="Not sure">Not sure / ഉറപ്പില്ല</label></div></div>
+</div>
+
+<div class="card"><h2>4. Concerns and suggestions / ആശങ്കകളും നിർദേശങ്ങളും</h2>
+<div class="q"><div class="qtitle">Q7. What is your biggest concern about using such a wearable? <span>ഇത്തരമൊരു ഉപകരണം ഉപയോഗിക്കുന്നതിൽ നിങ്ങളുടെ പ്രധാന ആശങ്ക എന്താണ്?</span></div><div class="options">
+<label class="opt"><input type="radio" name="concern" value="Privacy and personal data / സ്വകാര്യതയും വ്യക്തിഗത വിവരങ്ങളും" required>Privacy and personal data / സ്വകാര്യതയും വ്യക്തിഗത വിവരങ്ങളും</label><label class="opt"><input type="radio" name="concern" value="False or accidental alerts / തെറ്റായ അല്ലെങ്കിൽ അബദ്ധത്തിലുള്ള അലർട്ടുകൾ">False or accidental alerts / തെറ്റായ അല്ലെങ്കിൽ അബദ്ധത്തിലുള്ള അലർട്ടുകൾ</label><label class="opt"><input type="radio" name="concern" value="Device or network failure / ഉപകരണം അല്ലെങ്കിൽ നെറ്റ്‌വർക്ക് തകരാർ">Device or network failure / ഉപകരണം അല്ലെങ്കിൽ നെറ്റ്‌വർക്ക് തകരാർ</label><label class="opt"><input type="radio" name="concern" value="Misuse or unauthorized access / ദുരുപയോഗം അല്ലെങ്കിൽ അനധികൃത പ്രവേശനം">Misuse or unauthorized access / ദുരുപയോഗം അല്ലെങ്കിൽ അനധികൃത പ്രവേശനം</label><label class="opt"><input type="radio" name="concern" value="Cost and maintenance / ചെലവും പരിപാലനവും">Cost and maintenance / ചെലവും പരിപാലനവും</label><label class="opt"><input class="otherConcern" type="radio" name="concern" value="Other / മറ്റുള്ളവ">Other / മറ്റുള്ളവ</label></div></div>
+<div class="q"><div class="qtitle">Q8. What privacy protection would you expect? <span>ഏത് സ്വകാര്യതാ സംരക്ഷണമാണ് നിങ്ങൾ പ്രതീക്ഷിക്കുന്നത്?</span></div><div class="options">
+<label class="opt"><input type="radio" name="privacy" value="Only share location after user activates SOS" required>Share location only after user activates SOS / SOS പ്രവർത്തിപ്പിച്ചാൽ മാത്രം ലൊക്കേഷൻ പങ്കിടുക</label><label class="opt"><input type="radio" name="privacy" value="User chooses and can change recipients">User chooses and can change recipients / അലർട്ട് ലഭിക്കുന്നവരെ ഉപയോക്താവിന് തിരഞ്ഞെടുക്കാനും മാറ്റാനും കഴിയണം</label><label class="opt"><input type="radio" name="privacy" value="Secure storage and limited retention">Secure storage and limited retention / സുരക്ഷിത സംഭരണവും പരിമിതമായ ഡാറ്റാ സൂക്ഷിപ്പും</label><label class="opt"><input type="radio" name="privacy" value="All of these / ഇവയെല്ലാം">All of these / ഇവയെല്ലാം</label></div></div>
+<div class="q"><div class="qtitle">Q9. Would you be willing to review or test a supervised prototype after safety, privacy and legal checks? <span>സുരക്ഷ, സ്വകാര്യത, നിയമപരിശോധനകൾക്ക് ശേഷം മേൽനോട്ടത്തിലുള്ള പ്രോട്ടോടൈപ്പ് പരിശോധിക്കാൻ താൽപര്യമുണ്ടോ?</span></div><div class="options">
+<label class="opt"><input type="radio" name="testing" value="Yes" required>Yes / ഉണ്ട്</label><label class="opt"><input type="radio" name="testing" value="Maybe">Maybe / ആലോചിക്കാം</label><label class="opt"><input type="radio" name="testing" value="No">No / ഇല്ല</label></div></div>
+<label>Q10. What improvement or suggestion would you give? / എന്ത് മെച്ചപ്പെടുത്തലോ നിർദേശമോ നൽകാനുണ്ട്?<textarea name="suggestion" rows="4" maxlength="1000" placeholder="Please do not include names or sensitive incident details. / പേരുകളോ സ്വകാര്യ സംഭവവിവരങ്ങളോ ചേർക്കരുത്."></textarea></label>
+</div>
+
+<div class="card"><h2>5. Consent / സമ്മതം</h2>
+<label class="opt"><input type="checkbox" name="consent" value="yes" required> I understand the purpose of this student innovation survey and voluntarily agree to submit my responses. I understand my email is collected to prevent duplicate submissions and send survey updates/receipt. I can choose not to participate.<br>ഈ വിദ്യാർത്ഥി നവീകരണ സർവേയുടെ ലക്ഷ്യം മനസ്സിലാക്കി സ്വമേധയാ മറുപടികൾ സമർപ്പിക്കാൻ സമ്മതിക്കുന്നു. ഒരാൾക്ക് ഒരു മറുപടി മാത്രമെന്നത് ഉറപ്പാക്കാനും സർവേ വിവരങ്ങൾ അയയ്ക്കാനുമായി ഇ-മെയിൽ ശേഖരിക്കുമെന്ന് മനസ്സിലാക്കുന്നു.</label>
+<p class="small">If you are under 18, take part only with the knowledge/permission of a parent, guardian or school supervisor. Do not use this survey to report an emergency. For immediate danger, contact local emergency services directly.</p>
+</div>
+<div class="card"><button id="submit" type="submit">Submit survey / സർവേ സമർപ്പിക്കുക</button><p id="status" role="status"></p></div>
+</form>
+
+<div class="card" id="result"><h2>Thank you! / നന്ദി!</h2><p class="success">Your response has been recorded. / നിങ്ങളുടെ മറുപടി രേഖപ്പെടുത്തി.</p><div id="personal"></div><h2 style="margin-top:20px">Survey findings so far / ഇതുവരെയുള്ള സർവേ കണ്ടെത്തലുകൾ</h2><div id="aggregate"></div><p class="small">Aggregate findings are based on submitted responses available to this survey. They are descriptive feedback, not scientific proof or a measure of actual drug prevalence.</p></div>
+</main><footer>DrugWatch · YIP 9.0 student innovation concept · Survey data should be handled confidentially.</footer>
+<script>
+const ENDPOINT = "https://script.google.com/macros/s/AKfycbzd0oXwlgpyUPSEgcXZ7AZW91-b9pLM4loh6AJnETPlBrSvcyRgQRqZrG0g4ChKsD9Tqw/exec";
+const form=document.getElementById('survey'), statusBox=document.getElementById('status'), btn=document.getElementById('submit');
+function val(fd,k){return fd.get(k)||"Not answered"}
+form.addEventListener('submit',async e=>{
+ e.preventDefault();
+ if(ENDPOINT.startsWith("PASTE_")){statusBox.className="error";statusBox.textContent="The survey administrator must connect the secure Google Apps Script endpoint before accepting responses. See SETUP.txt.";return}
+ const fd=new FormData(form);
+ const payload={name:val(fd,'name'),email:val(fd,'email').trim().toLowerCase(),locality:val(fd,'locality'),place:val(fd,'place'),district:val(fd,'district'),group:val(fd,'group'),importance:val(fd,'importance'),barriers:fd.getAll('barriers'),channel:val(fd,'channel'),usefulness:val(fd,'usefulness'),feature:val(fd,'feature'),recipient:val(fd,'recipient'),concern:val(fd,'concern'),privacy:val(fd,'privacy'),testing:val(fd,'testing'),suggestion:val(fd,'suggestion'),consent:fd.get('consent')==='yes'};
+ btn.disabled=true;statusBox.className='';statusBox.textContent='Submitting securely… / സമർപ്പിക്കുന്നു…';
+ try{
+  const response=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)});
+  const data=await response.json();
+  if(!data.ok) throw new Error(data.message||'Submission failed');
+  document.getElementById('personal').innerHTML=`<div class="metric"><b>Respondent:</b> ${esc(data.personal.group)}</div><div class="metric"><b>Perception:</b> ${esc(data.personal.usefulness)}</div><div class="metric"><b>Main concern:</b> ${esc(data.personal.concern)}</div><p>${esc(data.personal.message)}</p>`;
+  document.getElementById('aggregate').innerHTML=`<div class="metric"><b>Total responses:</b> ${data.stats.total}</div><div class="metric"><b>Think it is useful:</b> ${data.stats.usefulPct}%</div><div class="metric"><b>Want privacy safeguards:</b> ${data.stats.privacyPct}%</div><p><b>Most common stakeholder group:</b> ${esc(data.stats.topGroup||'Not enough data')}</p><p><b>Most common concern:</b> ${esc(data.stats.topConcern||'Not enough data')}</p><p class="small">Your response ID: ${esc(data.responseId)}</p>`;
+  form.style.display='none';document.getElementById('result').style.display='block';window.scrollTo({top:0,behavior:'smooth'});
+ }catch(err){statusBox.className='error';statusBox.textContent=err.message+' Please check your email and try again, or contact the survey administrator.';btn.disabled=false}
+});
+function esc(x){return String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+</script></body></html>
